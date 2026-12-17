@@ -1,80 +1,139 @@
-<!DOCTYPE HTML>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Runchen Li - Personal Website</title>
-  <meta name="description" content="Runchen Li - Personal Website" />
-  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-  <link rel="stylesheet" type="text/css" href="style/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Runchen Li | Physics, Stony Brook University</title>
+  <link rel="icon" href="style/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style/style.css">
+  <script defer src="menu.js"></script>
 </head>
-   <style>
-        body {
-    font-family: Arial, sans-serif;
-    padding: 20px;
-    background-color: #f4f4f4;
-    background-image: linear-gradient(0deg, transparent 24%, rgba(0, 0, 0, 0.05) 25%, rgba(0, 0, 0, 0.05) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.05) 75%, rgba(0, 0, 0, 0.05) 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, rgba(0, 0, 0, 0.05) 25%, rgba(0, 0, 0, 0.05) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.05) 75%, rgba(0, 0, 0, 0.05) 76%, transparent 77%, transparent);
-    background-size: 50px 50px;
-}
-        .container {
-    max-width: 800px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border: 3px solid #ccc; /* Adds a solid border */
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow for a 3D effect */
-    border-radius: 5px; /* Optional: rounds the corners */
-}
-        h1, h2 {
-            color: #333;
-        }
-        p, li {
-            margin: 10px 0;
-        }
-        ul {
-            padding-left: 20px;
-        }
-    </style>
 <body>
- <div class="container">
-  <div id="main">
-    <div id="header">
-      <div id="logo">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="container bar">
+      <a class="brand" href="index.html">Runchen Li</a>
+      <div class="desktop">
+        <nav aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
+      </div>
+      <details class="nav-drawer">
+        <summary>Menu</summary>
+        <nav aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1" class="container">
+    <section class="hero">
+      <div>
         <h1>Runchen Li</h1>
-        <div class="slogan">Exploring the Frontiers of Condensed State Physics</div>
-      </div>
-
-      <div id="menubar">
-        <ul id="menu">
-          <li class="current"><a href="index.html">Home</a></li>
-          <li><a href="Resume.html">Resume</a></li>
-          <li><a href="research.html">My Research Experiences</a></li>
-          <li><a href="Publications.html">Publications</a></li>
-          <li><a href="team.html">My Team</a></li>
-          <li><a href="asps.html">ASPS Club</a></li>
+        <p class="subtitle">Ph.D. Student in Physics, Stony Brook University</p>
+        <p class="pitch">Physics Ph.D. student who builds, inspects, and electrically tests graphene devices, using EBL, plasma etching, e-beam evaporation, SEM, and AFM.</p>
+        <p class="internship">2024 process engineering intern at SMIC.</p>
+        <ul class="chips" aria-label="Focus areas">
+          <li>Microfabrication</li>
+          <li>Metrology (SEM · AFM · QCM)</li>
+          <li>Electrical Characterization</li>
         </ul>
+        <div class="actions">
+          <a class="button primary" href="Runchen_Li_Resume.pdf" download>Resume (PDF)<span aria-hidden="true">↓</span></a>
+          <a class="button" href="research.html">Research</a>
+          <a class="button" href="Publications.html">Publications</a>
+        </div>
+        <p class="contact-links">
+          <span>Contact: <a href="tel:+13475883176">(347) 588-3176</a></span>
+          <span class="separator" aria-hidden="true">·</span>
+          <a href="mailto:runchenli.mike@gmail.com">runchenli.mike@gmail.com</a>
+        </p>
       </div>
-    </div>
-
-    <div id="site_content">
-      <div id="content">
-        <!-- Content for Home Page Goes Here -->
-        <h3>Welcome to My Personal Website</h3>
-        <p>This website is a comprehensive overview of my academic and research endeavors in the field of physics, and you can also find some information for my team and me.</p>
-        <P>My name is Runchen Li. Yeah, this might be hard to pronounce, I understand the awkwardness of calling someone by the wrong name, so you can call me Mike if you want. </P>
-        <h3>My Undergraduate Major</h3>
-        <p>My major at Anhui University is Applied Physics.</p>
-        <p>My double major at Stony Brook University is Physics and Mathematician. I also minor in Politics and learned a lot about applied statistics and business.</p>
-        <h4>My Past Experiences</h4>
-        <p>I studied at Anhui University for 2 years (2021-2023), after which I was offered an exchange and transfer student program with Stony Brook University (2024-2025). And I expect to graduate from Stony Brook University in 2025 with degrees from both Stony Brook University and Anhui University.</p>
-        <h3><strong>My Current Research Direction</strong></h3>
-        <p>Right now my direction of interest is the two-dimensional materials part of condensed matter physics. I am very interested in multilayer material stacks and their interactions and effects. Let's imagine a world of nanometers and micrometers where materials and atoms that are too small to be real interact with each other to form promising and interesting physical phenomena.
-          And I had a project is about graphene, the king of the 2D material,  I'm currently interested in the moire spots it forms with hexagonal boron nitride in the same lattice orientation, because it would have interesting phenomena like superlattice and superconductivity.</p>
-        <p>If you are interested in my experience, my past work and projects can be found at <strong>My Research Experience</strong></p>
+      <aside class="card snapshot">
+        <h2>Process &amp; Metrology Snapshot</h2>
+        <dl>
+          <dt>Patterning &amp; Etch</dt><dd>EBL (dose &amp; PMMA tests), AFM cutting, plasma etching</dd>
+          <dt>Deposition</dt><dd>E-beam evaporation (Ti/Au, QCM), RF sputtering</dd>
+          <dt>Inspection</dt><dd>SEM (metal leads), AFM morphology and depth</dd>
+          <dt>Electrical Test</dt><dd>Probe station, four-terminal magnetotransport</dd>
+          <dt>Industry</dt><dd>SMIC · 2024 Process Engineering Intern</dd>
+        </dl>
+      </aside>
+    </section>
+    <section class="block selected">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card project project-featured">
+          <div class="project-summary">
+            <span class="tag">Ph.D. Project</span>
+            <h3><a href="research.html#phd-project">Gate-Defined Antidots in Bilayer Graphene</a></h3>
+            <p>How does the gate pattern control tunneling through a quantum Hall antidot? I define gate patterns, fabricate devices, and measure four-terminal longitudinal and Hall resistance in a magnetic field, where resistance oscillations appear as the gate voltage is swept.</p>
+            <a class="view-project" href="research.html#phd-project" aria-label="Read the project: Gate-Defined Antidots in Bilayer Graphene">Read the project <span aria-hidden="true">→</span></a>
+          </div>
+          <div>
+            <h4 class="kicker" id="phd-methods-label">Methods across my Ph.D. work</h4>
+            <dl class="spec" aria-labelledby="phd-methods-label">
+              <dt>Patterning:</dt> <dd>AFM cutting (gates, explored) · EBL (electrodes, dose &amp; PMMA tests)</dd>
+              <dt>Fabrication:</dt> <dd>Plasma etching · E-beam evaporation · QCM</dd>
+              <dt>Inspection:</dt> <dd>SEM (metal leads) · AFM morphology &amp; depth</dd>
+              <dt>Electrical test:</dt> <dd>Probe station · Four-terminal magnetotransport</dd>
+            </dl>
+          </div>
+        </article>
+        <article class="card project">
+          <span class="tag">Thin Films (earlier project)</span>
+          <h3><a href="research.html#nico2o4">RF-Sputtered NiCo₂O₄ Thin Films</a></h3>
+          <p>Deposited NiCo₂O₄ films on silicon by RF sputtering, varied substrate temperature, Ar/O₂ ratio, and RF power, and measured resistance versus temperature, resistivity, and Hall coefficient.</p>
+          <a class="view-project" href="research.html#nico2o4" aria-label="View project: RF-Sputtered NiCo₂O₄ Thin Films">View project <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card project">
+          <span class="tag">Cryogenic Testing (earlier project)</span>
+          <h3><a href="research.html#nb-jj">Nb Josephson Junction I–V Characterization</a></h3>
+          <p>Measured I–V curves of Nb Josephson junctions from 4 to 10 K, extracted the critical current, and plotted the temperature-dependent curves in MATLAB.</p>
+          <a class="view-project" href="research.html#nb-jj" aria-label="View project: Nb Josephson Junction I–V Characterization">View project <span aria-hidden="true">→</span></a>
+        </article>
       </div>
+    </section>
+    <section class="block">
+      <h2>Publication</h2>
+      <article class="card paper">
+        <div>
+          <p class="venue"><em>Nature Communications</em> 16, 10375 (2025)</p>
+          <h3>Localizing individual exciton on a quantum Hall antidot</h3>
+          <p>R. Pu et al.</p>
+          <p><strong>Role:</strong> Co-author; contributed sample preparation.</p>
+        </div>
+        <a class="button" href="https://doi.org/10.1038/s41467-025-65369-9">View DOI <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+    <section class="block about">
+      <h2>About</h2>
+      <p>I am a Physics Ph.D. student at Stony Brook University working on experimental condensed-matter physics in the Xu Du group. My Ph.D. project uses patterned gates to define quantum Hall antidots in bilayer graphene. Much of my work is process and inspection: electron-beam lithography, plasma etching, Ti/Au e-beam evaporation with QCM thickness monitoring, SEM imaging, and AFM checks of morphology and depth, followed by electrical tests. Earlier, I sputtered oxide thin films at Anhui University and was a process engineering intern at SMIC in 2024, with exposure to wafer fabrication flows.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <p><strong>Runchen Li</strong> · Ph.D. Student in Physics, Stony Brook University</p>
+        <p class="contact-links">
+          <span>Contact: <a href="tel:+13475883176">(347) 588-3176</a></span>
+          <span class="separator" aria-hidden="true">·</span>
+          <a href="mailto:runchenli.mike@gmail.com">runchenli.mike@gmail.com</a>
+        </p>
+      </div>
+      <nav aria-label="Footer">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
     </div>
-    
-    <!-- Footer or Additional Content Can Go Here -->
-
-  </div>
+  </footer>
 </body>
 </html>

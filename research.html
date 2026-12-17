@@ -1,268 +1,202 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Research Experiences</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            padding: 20px;
-            background-color: #f4f4f4;
-            background-image: linear-gradient(0deg, transparent 24%, rgba(0, 0, 0, 0.05) 25%, rgba(0, 0, 0, 0.05) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.05) 75%, rgba(0, 0, 0, 0.05) 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, rgba(0, 0, 0, 0.05) 25%, rgba(0, 0, 0, 0.05) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.05) 75%, rgba(0, 0, 0, 0.05) 76%, transparent 77%, transparent);
-            background-size: 50px 50px;
-        }
-        h1 { 
-            color: navy;
-            text-align: center;
-        }
-        .experience { 
-            margin-top: 20px;
-        }
-        .title { 
-            font-size: 24px;
-            margin-top: 50px; /* Add space above the title */
-        }
-        .content1 { 
-            font-size: 15px;
-            overflow: auto; /* Ensure the content wraps around the image */
-        }
-        .content2{
-         font-size: 15px;
-            overflow: auto; /* Ensure the content wraps around the image */
-            text-aline: left;
-        }
-        .image-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px; /* Added gap between images */
-            margin-bottom: 20px;
-        }
-        .image {
-            flex: 1; /* Make both images take equal space */
-            max-width: 45%; /* Adjust the width as needed */
-        }
-        .time-place { 
-            margin-top: 10px;
-            font-style: italic;
-            clear: both;
-        }
-        img { 
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-        .poster-link {
-            display: block;
-            margin-top: 10px;
-            text-align: right;
-        }
-        section {
-            font-size: 14px;
-        }
-        .image-2 { 
-            float: left; /* Changed to left for text wrapping */
-            margin-right: 20px; /* Added margin-right */
-            width: 50%; /* Adjust the width as needed */
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Runchen Li</title>
+  <link rel="icon" href="style/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style/style.css">
+  <script defer src="menu.js"></script>
 </head>
 <body>
-
-
-    
-    
-    <!-- 第一个实验经历 -->
-    
-    <h1>Research Experiences</h1>
-    <div class="experience">
-        <h2>Moiré Patterns in 2D Materials</h2>
-        <div class="content1">
-            <p>This research explores moiré patterns in two-dimensional superlattices, focusing on the manipulation of these patterns by applying mechanical stress to graphene and hBN layers.</p>
-            <p>We used atomic force microscopy (AFM) to find 42nm and 24nm thick hexagonal boron nitride(hBN) that could be used as the bottom hBN and Mid-hBN. Next, We have found some graphene that appears to have the Lattice orientation in the same direction as Mid-hBN and the right shape under optical microscopy. After finding all suitable samples, we successfully stacked them together on a Si/Sio2 substrate. Afterwards, in order to apply stress to change the shape of the moire, we successfully transferred it to a plastic substrate and successfully applied stress through PMMA.</p>
-            <p>I utilized DesignCAD to design the electrodes. Following the design phase, I employed electron beam evaporation to deposit a thin metal film on the sample's surface. The samples were then exposed under a Scanning Electron Microscope (SEM). Through a series of repeated operations including development and etching, I successfully grew the alignment marks and electrodes. This process was further refined through Plasma etching to complete the sample processing. Finally, the prepared sample was installed into a cryogenic strong magnetic device for further experiments.</p>
-            <p>The change and distribution of resistance and current density under different magnetic field intensity were measured at 4K temperature. We can clearly see the split of the Landau level and the secondary Dirac points. That means we've managed to find and change the size and shape of moire.</p>
-            <p>At present, the shape and size of moire have been successfully changed by applying stress under the condition of 4K strong magnetic field, and the changes of its resistance and current density have been tested. It is proved that the scheme of changing the shape of moire by applying stress to PMMA is feasible.</p>
-        </div>
-         <div class="content1">
-            <p>This research explores moiré patterns in two-dimensional superlattices, focusing on the manipulation of these patterns by applying mechanical stress to graphene and hBN layers.</p>
-            <a href="Moire Research Picture/Moire Poster.pdf" class="poster-link" target="_blank" download="My Poster.pdf">Download Moiré Poster (PDF)</a>
-        </div>
-       <div class="image-container">
-                <div class="image">
-                    <img src="Moire Research Picture/My Poster.jpg" alt="Research Poster on Moiré Patterns">
-                    <p style="text-align: center;">Research Presentation</p>
-                </div>
-                <div class="image">
-                    <img src="Moire Research Picture/My Poster2.jpg" alt="Research Poster on Moiré Patterns 2">
-                    <p style="text-align: center;">Research Presentation 2</p>
-                </div>
-            </div>
-        <div class="time-place">
-            <p>Time: July 10, 2023 - Present</p>
-            <p>Professor: Xu Du</p>
-            <p>Place: Stony Brook University, Department of Physics and Astronomy</p>
-        </div>
-</div>
-
-    
-
-    <!-- 第二个实验经历 -->
-
-        
-
-        
-    <div class="experience">
-        <h2>Seeking optimal NiCo<sub>2</sub>O<sub>4</sub> Thin Films Growth by Sputter</h2>
-        <div class="content1">
-           <p>Subject: Under different conditions (temperature, gas ratio, RF power), use Sputter to grow the optimal NiCo<sub>2</sub>O<sub>4</sub> thin film, and determine the best growth conditions by measuring its resistance versus temperature curve and its Hall effect under a magnetic field.</p>
-            <p>Initially, I prepared the sputtering targets by learning to utilize a muffle furnace to calcine and grind the materials. This process involved carefully controlling the temperature and duration to ensure high-quality target materials. After preparing the targets, I proceeded with the sputtering process to grow NiCo<sub>2</sub>O<sub>4</sub> thin films on Si substrates under different conditions, including a range of temperatures (300°C to 500°C), various Ar to O<sub>2</sub> gas ratios (1:1, 1:2, 2:1), and different RF powers (20W, 30W).</p>
-            <p>Once the thin films were grown, I used a microscope to apply silver paste to the four corners of the samples. This step was crucial for ensuring good electrical contact. I then connected gold wires to the samples to facilitate subsequent four-point measurements. To measure the resistance versus temperature (R-T) curves, I utilized a Cryogenic device, which allowed for precise control of the temperature range during the measurements.</p>
-            <p>In addition to measuring the R-T curves, I also used the four-point method to determine the resistivity and Hall coefficient of the samples. This involved applying a known current through the samples and measuring the resulting voltage drop, which provided accurate data on the electrical properties of the thin films. With the assistance of a PhD student, I analyzed the collected data to identify the optimal growth conditions for NiCo<sub>2</sub>O<sub>4</sub> thin films.</p>
-            <p>The combination of varying temperatures, gas ratios, and RF powers allowed us to systematically study the effects of these parameters on the film's properties. The comprehensive analysis helped us determine the best conditions for achieving the desired electrical characteristics, including minimal resistivity and favorable Hall effect. This research provided valuable insights into the optimization of NiCo<sub>2</sub>O<sub>4</sub> thin films for potential applications in electronic devices.</p>
-
-            <div class="image-container">
-                <div class="image">
-                    <img src="Ni0204_Research Picture/Sputter_NiCo2O4.jpg" alt="Sputter生长NiCo2O4">
-                    <p style="text-align: center;">Used Sputter to NiCo<sub>2</sub>O<sub>4</sub></p>
-                </div>
-                <div class="image">
-                    <img src="Ni0204_Research Picture/RT_Curve.jpg" alt="RT曲线">
-                    <p style="text-align: center;">The R-T Curve of the NiCo<sub>2</sub>O<sub>4</sub></p></p>
-                </div>
-                <div class="image">
-                    <img src="Ni0204_Research Picture/Hall_Effect_Measurement.jpg" alt="测量霍尔效应">
-                    <p style="text-align: center;">The Hall Effect of the NiCo<sub>2</sub>O<sub>4</sub></p></p>
-                </div>
-            </div>
-        </div>
-     <div class="time-place">
-            <p>Time: June 2022 - October 2022</p>
-            <p>Professor: Xuegang Chen</p>
-            <p>Place: Anhui University, Department of Physics Science</p>
-        </div>
- </div>
-
-
-
-
-
-
-    <!-- 第三个实验经历 -->
-
-
-<div class="experience">
-    <h2>Development and Implementation of Control Programs Using LabVIEW</h2>
-    <div class="content1">
-        <p>LabVIEW can be viewed as both a programming language and a measurement and control tool, often used to handle highly repetitive tasks. By combining programming skills with LabVIEW software, we were able to design and develop scripts and control programs for use in magneto-electric transportation systems. This implementation is divided into two main parts:</p>
-        <p>First, by writing scripts to optimize the operating instructions and workflows of the magneto-electric transport system, we were able to improve the efficiency and management of material data acquisition. This not only improves the quality of monitoring data processing, but also significantly reduces the cost and time of manual operations, especially during data collection.</p>
-        <p>Secondly, the function of remote real-time data observation and control of measuring instruments is realized. This allows experimentalists to view and analyze data in real time, reducing the need for on-site operations and thus significantly reducing the burden on human resources.</p>
-        <p>In this project, our team successfully mastered the technology related to the transmission, storage, and display of basic data. First, we designed and implemented a powerful program that can efficiently handle the transmission and storage of instrument data in a magnetron transport system, and also supports the visual display and plotting of data. This not only improves the efficiency of data processing, but also optimizes the clarity and accuracy of data presentation.</p>
-        <p>Further, in order to enhance the logic of the program and simplify the subsequent review and modification, we adopted the strategy of sub-VI (Virtual Instrumentation). This approach not only makes the program structure clearer, but also facilitates maintenance and extension. In addition, we have developed a special program bar which allows the experimenter to arrange different program modules into the execution box on demand by simple drag-and-drop operations. In this way, individual programs can be executed automatically in a predefined order, thus significantly saving the experimenter's time.</p>
-        <p>Experimenters no longer need to continuously monitor the instrument or manually adjust the experimental steps, which greatly reduces labor costs and improves experimental efficiency. Through the application of these technologies, we have effectively simplified the experimental process and made the operation of magnetron transport experiments more efficient and user-friendly.</p>
-        <div class="image-container">
-            <div class="image">
-                <img src="Labview_Research Pictures/LabVIEW_Interface.jpg" alt="LabVIEW Interface">
-                <p style="text-align: center;">LabVIEW Interface</p>
-            </div>
-        </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="container bar">
+      <a class="brand" href="index.html">Runchen Li</a>
+      <div class="desktop">
+        <nav aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
+      </div>
+      <details class="nav-drawer">
+        <summary>Menu</summary>
+        <nav aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
+      </details>
     </div>
- <div class="time-place">
-            <p>Time: November 2022 -  November 2023</p>
-            <p>Professor: Xuegang Chen</p>
-            <p>Place: Anhui University, Department of Physics Science</p>
- </div>
-</div>
+  </header>
+  <main id="main-content" tabindex="-1" class="container research">
+    <h1 class="page-title">Research</h1>
+    <p class="intro">My Ph.D. work centers on one question: how a gate pattern shapes transport in bilayer graphene. Below are the design idea, an explored route to gate definition, and the fabrication and test methods I use.</p>
 
+    <section id="phd-project" aria-labelledby="phd-question">
+      <div class="card question" id="phd-research">
+        <p class="kicker">Stony Brook University · Xu Du Group · Ph.D. project</p>
+        <h2 id="phd-question">How does the gate pattern control tunneling through a quantum Hall antidot?</h2>
+      </div>
 
-
-
-
-    <!-- 第四个实验经历 -->
-
-
-        
-
-
-    <div class="experience">
-        <h2>Algae Evolution Algorithm Research</h2>
-        <div class="content1">
-            <p>Objective: The aim of this research is to simulate and analyze the distribution patterns of aquatic algae plants using advanced deep learning algorithms. This study is pivotal for understanding and predicting algal blooms, which have significant environmental and economic impacts.</p>
-            <p>Methodology: I contributed to the research by utilizing Python for the development of a simulation model. This model predicts the distribution of algae based on various environmental parameters and biological factors.</p>
-            <div class="content1">
-                <h3>Physical Logic</h3>
-                <p>Initially, a portion of algae is randomly placed in a lake with varying terrain below a horizontal plane. The algae then undergo first-generation growth and reproduction. Typically, algae in higher terrain grow better and produce more seeds, making their first-generation seeds higher than those in lower terrain areas. Due to algae spore reproduction relying on "biological transfer" and "water flow transfer," in higher terrain, where fish life is more abundant and water flow moves towards lower terrain, the second-generation seeds will disperse from high to low terrain, with parent and offspring distances being relatively far. In contrast, seeds in lower terrain, due to lesser water movement and the physical phenomenon of underwater eddies, will largely perish or propagate towards higher terrain, with parent and offspring distances being relatively close. Since algae compete with each other, there is a limit to the number of algae in a region. After selecting the second generation, the same logical analysis and iteration process is repeated.</p>
-            </div>
-            <div class="content1">
-                <h3>Mathematical Logic</h3>
-                <p>Initially, the quantity of algal plants is considered as the fitness function/fitness value. Random coordinates and points are selected within the area, their corresponding fitness values are calculated and ranked; thereafter, the second generation evolves in order from high to low fitness. That is, points with high fitness will have more points selected around them for the next fitness calculation, with a greater distance from the previous points, while points with low fitness will select points towards the direction of high fitness points, with a smaller distance from the previous points. Additionally, the principle of competition is introduced, meaning that the number of points in an area cannot exceed a threshold value.</p>
-            </div>
-             <div class="content2">
-                <h3>Fluid Mechanics Insights</h3>
-                <div class="highlight">
-                    <p>In fluid mechanics, the movement of water towards lower terrain can be explained by the physical fluid mechanics equations of mass conservation and momentum conservation.</p>
-                    <p>Firstly, consider the mass conservation equation, which indicates that under steady-flow conditions, the water flow rate through a particular cross-section should remain constant. Assuming two positions on the same horizontal plane, one at a higher elevation and the other at a lower elevation, the lower position has a smaller vertical height, requiring less gravitational potential energy to overcome. Therefore, according to mass conservation, the water flow rate through the lower position is larger, keeping the overall system's water flow constant.</p>
-                    <p>Secondly, consider the momentum conservation equation, which states that in the absence of external forces, the total amount of momentum in the fluid remains constant in steady flow. At two positions on the same horizontal plane affected by gravity, which points towards lower terrain, according to momentum conservation, the water flow will accelerate when passing through the lower position because the gravitational force provides additional momentum. This leads to an increase in water flow speed, causing the water to flow more quickly towards the lower terrain. In fluid mechanics, the momentum conservation equation explains why water flow accelerates when passing through lower terrain.</p>
-                </div>
-        <div class="image-2">
-            <img src="Algae Evolution Algorithm Research Picture/The Algal Revolution.jpg" style="width: 100%;">
-            <p style="text-align: center;">Successfully completed the program using Python</p>
-          <div class="time-place">
-            <p>Time: November 23, 2022 - December 21, 2023</p>
-            <p>Professor: Xiaoming Zhang</p>
-            <p>Place: Anhui University, Department of Physics Science</p>
+      <article class="card antidot" id="phd-antidot">
+        <div class="labels">
+          <span class="tag">Bilayer Graphene Antidot</span>
+          <span class="note">Conceptual schematic</span>
         </div>
+        <h3>Gate-Defined Antidots in Bilayer Graphene</h3>
+        <div class="story">
+          <div>
+            <h4>The design idea</h4>
+            <p>A circular opening in the top graphite gate changes the local potential in the bilayer graphene below it, while side gates tune how neighboring regions couple. In the quantum Hall regime, a localized edge state can form around this antidot, and tunneling between it and the extended edge channels can make transport resonant as the gate voltage is tuned. This is the working interpretation behind the device design, not a measured result.</p>
+            <h4 id="magnetotransport">What I measured</h4>
+            <p>I measured four-terminal longitudinal and Hall resistance at <span class="unit">0.3 K</span> in a magnetic field. While sweeping the gate voltage, I observed resistance oscillations; relating them to antidot tunneling is the next step, not a conclusion.</p>
+          </div>
+          <dl class="spec">
+            <dt>Measured</dt><dd><span class="unit">0.3 K</span> · Four-terminal · Hall resistance · Gate-voltage sweep · Magnetic field</dd>
+            <dt>Device</dt><dd>Bilayer graphene</dd>
+            <dt>Status</dt><dd>Ph.D. project</dd>
+          </dl>
         </div>
-             </div>
-             </div>
-         </div>
 
+        <figure class="schematic-frame">
+          <span class="preview">Conceptual schematic · not to scale</span>
+          <img class="schematic-desktop" src="assets/Antidot.svg" width="1200" height="724" alt="Two conceptual top views. Left: a top graphite gate with a circular opening and two side gates separated by curved trenches. Right: the continuous bilayer graphene below, with extended edge channels, a localized edge state circling the antidot, and dashed lines marking possible tunneling.">
+          <div class="schematic-mobile">
+            <figure>
+              <h4>01 Patterned graphite gate</h4>
+              <picture>
+                <source media="(max-width: 359px)" srcset="assets/antidot-panel-01.svg#svgView(viewBox(74,208,480,328))">
+                <img src="assets/antidot-panel-01.svg" width="532" height="328" alt="Conceptual top view, not to scale, of a patterned graphite gate with a central circular opening and two curved isolation trenches separating two side gates; the bilayer graphene sheet underneath remains continuous.">
+              </picture>
+              <figcaption>Curved trenches isolate the side gates. The graphene below remains continuous.</figcaption>
+            </figure>
+            <figure>
+              <h4>02 Edge states in graphene</h4>
+              <picture>
+                <source media="(max-width: 359px)" srcset="assets/antidot-panel-02.svg#svgView(viewBox(646,208,480,328))">
+                <img src="assets/antidot-panel-02.svg" width="532" height="328" alt="Conceptual diagram, not to scale, of quantum Hall edge states in bilayer graphene: two extended edge channels along the sides coupled via dashed tunneling paths to a circular localized edge state circulating around the antidot.">
+              </picture>
+              <figcaption>Gate voltages are designed to tune coupling to a possible edge state around the antidot.</figcaption>
+            </figure>
+          </div>
+          <figcaption>A circular opening in the graphite gate defines an antidot in the continuous bilayer graphene below. The dashed lines indicate possible tunneling between extended edge channels and a localized edge state. Conceptual schematic, not to scale.</figcaption>
+        </figure>
+      </article>
 
-            
-               <!-- 第五个实验经历 -->
+      <div class="grid phd-methods">
+        <article class="card project" id="afm-gate-cutting">
+          <span class="tag">Gate definition</span>
+          <h3>Gate definition: exploring AFM cutting</h3>
+          <p>I explored local AFM cutting as one route to define gate patterns, aiming for cleaner, sharper edges. I compared the cut morphology at different AC frequencies and contact forces and inspected the results by AFM. Edges appeared smoother and better defined at lower AC frequencies (a qualitative, visual comparison). Depth was a separate observation: about 5–7 nm, with little difference across AC frequencies. Repeating the same circle 3–4 times did not noticeably deepen the cut and slightly distorted the pattern.</p>
+          <dl class="spec">
+            <dt>Explored:</dt> <dd>AFM cutting · AC frequency and contact force compared</dd>
+            <dt>Inspection:</dt> <dd>Edge morphology vs. depth</dd>
+          </dl>
+        </article>
+        <article class="card project" id="nanofab-metrology">
+          <span class="tag" id="fabrication">Microfabrication &amp; Metrology</span>
+          <h3>What I build and test: fabrication and characterization</h3>
+          <p><strong>Fabrication:</strong> graphene/hBN dry transfer. Cleanroom microfabrication: electron-beam lithography (EBL), including exposure-parameter tests and development, to define electrode patterns; plasma etching; and e-beam evaporation of Ti/Au contacts with quartz crystal microbalance (QCM) thickness monitoring.</p>
+          <p><strong>Inspection:</strong> hands-on SEM operation and imaging; AFM checks of morphology and depth.</p>
+          <p><strong>Electrical test:</strong> probe-station electrical measurements at the device level. Separately, four-terminal magnetotransport measurements at <span class="unit">0.3 K</span> in a magnetic field, as described above.</p>
+          <dl class="spec">
+            <dt>Fabrication</dt><dd>Cleanroom microfabrication · EBL · Plasma etching · E-beam evaporation · QCM</dd>
+            <dt>Inspection</dt><dd>SEM · AFM</dd>
+            <dt>Electrical test</dt><dd>Probe station · <span class="unit">0.3 K</span> magnetotransport</dd>
+          </dl>
+        </article>
+      </div>
 
-<div class="experience">
-    <h2>Research Project on Home External Environment Analysis System</h2>
-    <div class="content1">
-        <p>My Platform is a web-based App software that connects to the App Platform through the Internet of Things. The hardware system triggers the monitoring system on the conditions of the external environment and transmits the relevant data to the network platform through different predetermined monitoring programs using the TCP protocol, which establishes the connection first and then performs the data transmission according to the previously formulated trigger rules.</p>
-        <p>Once the connection is established, the data is transmitted according to the previously formulated triggering rules. The cloud platform analyzes the uploaded data with algorithms and transmits the data to a fixed board, where it is visualized. The platform detects the pattern of data changes to predict and judge whether there is a dangerous situation. When a potential safety issue is detected, the system alerts staff to contact the relevant family or responsible person through voice calls or text messages to verify the situation.</p>
-        <p>If there is indeed a problem, the App allows the user to manually call the police. After raising the alarm, the relevant emergency personnel can accurately know the safety problem and location, making certain preparations for intervention. This system significantly enhances the safety and security of home environments by providing real-time monitoring and quick response capabilities.</p>
-        <p>In this project, I served as the project leader and hardware manager. I utilized Keil to write the hardware programs and successfully completed the data measurement and visualization tasks. My responsibilities included designing and implementing the hardware system, ensuring the accurate collection and transmission of data, and overseeing the integration with the cloud platform for data analysis and visualization.</p>
-        <div class="image-container">
-            <div class="image">
-                <img src="Home_Environment_Research Pictures/Hardware_Design1.jpg" alt="Hardware Design">
-                <p style="text-align: center;">Hardware Design_1</p>
-            </div>
-            <div class="image">
-                <img src="Home_Environment_Research Pictures/Hardware_Design2.jpg" alt="Hardware Design">
-                <p style="text-align: center;">Hardware Design_2</p>
-            </div>
-            <div class="image">
-                <img src="Home_Environment_Research Pictures/Data_Visualization1.jpg" alt="Data Visualization">
-                <p style="text-align: center;">Data Visualization_1</p>
-            </div>
-               <div class="image">
-                <img src="Home_Environment_Research Pictures/Data_Visualization2.jpg" alt="Data Visualization">
-                <p style="text-align: center;">Data Visualization_2</p>
-            </div>
-        </div>
+      <div class="case-list">
+        <article class="case-block">
+          <h3>SEM inspection of evaporated metal leads</h3>
+          <p>After metal evaporation, I inspected electrodes and leads by SEM to check morphology and continuity. On some leads, I observed narrow dark-contrast lines that may indicate incomplete metal coverage, cracks, or film discontinuity. Using each feature's morphology, location, and whether it crossed the full lead width, I localized suspected open circuits ahead of electrical tests and device repair.</p>
+          <dl class="spec">
+            <dt>SEM</dt> <dd>Electrodes and leads · Suspected open-circuit localization</dd>
+          </dl>
+        </article>
+        <article class="case-block">
+          <h3>EBL dose and PMMA resist tests</h3>
+          <p>On an SEM-based EBL system, I ran iterative exposure-dose tests and varied PMMA solution concentration to adjust spin-coated resist thickness, then compared developed patterns across dose and thickness conditions. These tests were aimed at sharper edge definition, closer pattern fidelity to design dimensions, less residual resist from incomplete development, and less feature broadening from overexposure, as groundwork for finer nanostructures.</p>
+          <dl class="spec">
+            <dt>SEM-based EBL</dt> <dd>Dose and PMMA thickness · Developed-pattern comparison</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="planned" aria-labelledby="planned-experiments">
+      <h2 id="planned-experiments">Planned experiments <span>(Not Yet Measured)</span></h2>
+      <p>These are next steps for the antidot devices. No results are reported here.</p>
+      <div class="grid plans">
+        <article class="planned-card">
+          <span class="badge-planned">PLANNED · NO RESULTS YET</span>
+          <h3>Planned · Fractional quantum Hall tunneling</h3>
+          <p>Planned: study edge-state tunneling in the fractional quantum Hall regime and test possible transport mechanisms through its dependence on filling factor, magnetic field, and gate voltage.</p>
+          <p class="planned-status">Status: Planned · not yet measured</p>
+        </article>
+        <article class="planned-card">
+          <span class="badge-planned">PLANNED · NO RESULTS YET</span>
+          <h3>Planned · Thermopower and thermocurrent</h3>
+          <p>Planned: use a heater on the device to set up a temperature difference and calibrate it first. With open-circuit readout, the thermovoltage would give the thermopower S = −ΔV/ΔT; with a near-short-circuit, zero-bias readout, the temperature-driven current would be measured. No thermopower value will be quoted before the temperature difference is calibrated, and a thermocurrent is not a heat current.</p>
+          <p class="planned-status">Status: Planned setup · calibration / measurement pending</p>
+        </article>
+        <article class="planned-card">
+          <span class="badge-planned">PLANNED · NO RESULTS YET</span>
+          <h3>Planned · LED illumination</h3>
+          <p>Planned: compare the device current with the light on and off at comparable gate voltage, bias, and temperature, while watching for photothermal effects. This is independent of the thermocurrent measurement.</p>
+          <p class="planned-status">Status: Planned · not yet measured</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="earlier" aria-labelledby="earlier-projects">
+      <h2 id="earlier-projects">Earlier projects</h2>
+      <div class="grid projects">
+        <article class="card project" id="nico2o4">
+          <span class="tag" id="sputtering">Thin Films</span>
+          <h3>RF-Sputtered NiCo₂O₄ Thin Films</h3>
+          <p>Deposited NiCo₂O₄ thin films on silicon substrates using RF sputtering in Xuegang Chen's group at Anhui University. Varied substrate temperature, Ar/O₂ gas ratio, and RF power across growth runs, then measured resistance versus temperature, resistivity, and Hall coefficient to characterize how deposition conditions relate to film electrical transport.</p>
+          <dl class="spec">
+            <dt>Varied</dt><dd>Substrate temperature · Ar/O₂ ratio · RF power</dd>
+            <dt>Tests</dt><dd>R–T · Resistivity · Hall coefficient</dd>
+          </dl>
+          <p class="org">Anhui University · Xuegang Chen Group · 2022</p>
+        </article>
+        <article class="card project" id="nb-jj">
+          <span class="tag" id="josephson">Cryogenic Testing</span>
+          <h3>Nb Josephson Junction Cryogenic Characterization</h3>
+          <p>Characterized superconducting Nb Josephson junctions in the Stony Brook senior undergraduate physics laboratory. Measured current–voltage (I–V) curves across 4–10 K under cryogenic conditions, extracted the critical current (Ic), and plotted temperature-dependent curves in MATLAB to analyze superconducting junction behavior.</p>
+          <dl class="spec">
+            <dt>Conditions</dt><dd>4–10 K</dd>
+            <dt>Analysis</dt><dd>I–V · Critical current (Ic) · MATLAB</dd>
+          </dl>
+          <p class="org">Stony Brook University · Senior Undergraduate Physics Lab · 2025</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <p><strong>Runchen Li</strong> · Ph.D. Student in Physics, Stony Brook University</p>
+        <p class="contact-links">
+          <span>Contact: <a href="tel:+13475883176">(347) 588-3176</a></span>
+          <span class="separator" aria-hidden="true">·</span>
+          <a href="mailto:runchenli.mike@gmail.com">runchenli.mike@gmail.com</a>
+        </p>
+      </div>
+      <nav aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="Resume.html">Resume</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="Publications.html">Publications</a>
+        </nav>
     </div>
-    <div class="time-place">
-        <p>Time: October. 2021 – May 2023 </p>
-        <p>Professor: Lei Zhang</p>
-        <p>Place: Anhui University, Department of Integrated Circuits. </p>
-    </div>
-</div>
-
-
-
-
-
-
-
-            
+  </footer>
 </body>
 </html>
-
-
-
-            
